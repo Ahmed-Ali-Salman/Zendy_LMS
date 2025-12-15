@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+*.db
+*.sqlite3
+.DS_Store
+alembic/versions/*.py
+!alembic/versions/__init__.py
